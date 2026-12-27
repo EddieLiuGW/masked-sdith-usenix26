@@ -1,0 +1,63 @@
+cff-version: 1.2.0
+message: "If you use this implementation, please cite our USENIX Security 2026 paper."
+title: "Amortizing Randomness Cost: Efficient Masked Implementation of SDitH Signatures with Common Shares"
+type: software
+authors:
+  - family-names: "Liu"
+    given-names: "Guowei"
+    affiliation: "Shandong University"
+    orcid: "https://orcid.org/0009-0003-8555-7034"
+  - family-names: "Wang"
+    given-names: "Weijia"
+    affiliation: "Shandong University"
+    orcid: "https://orcid.org/0000-0001-6982-2537"
+  - family-names: "Wu"
+    given-names: "Lixuan"
+    affiliation: "Shandong University"
+    orcid: "https://orcid.org/0009-0001-8545-7581"
+  - family-names: "Wang"
+    given-names: "Chaoran"
+    affiliation: "Shandong University"
+    orcid: "https://orcid.org/0009-0002-1812-9868"
+  - family-names: "Fan"
+    given-names: "Yanhong"
+    affiliation: "Shandong University"
+    orcid: "https://orcid.org/0009-0009-7080-8615"
+  - family-names: "Wang"
+    given-names: "Jinliang"
+    affiliation: "Shandong University"
+    orcid: "https://orcid.org/0009-0004-3148-0964"
+  - family-names: "Wang"
+    given-names: "Meiqin"
+    affiliation: "Shandong University"
+    orcid: "https://orcid.org/0000-0003-1580-6544"
+repository-code: "https://github.com/EddieLiuGW/masked-sdith-usenix26"
+license: MIT
+version: "v1.1"
+preferred-citation:
+  type: conference-paper
+  title: "Amortizing Randomness Cost: Efficient Masked Implementation of SDitH Signatures with Common Shares"
+  authors:
+    - family-names: "Liu"
+      given-names: "Guowei"
+    - family-names: "Wang"
+      given-names: "Weijia"
+    - family-names: "Wu"
+      given-names: "Lixuan"
+    - family-names: "Wang"
+      given-names: "Chaoran"
+    - family-names: "Fan"
+      given-names: "Yanhong"
+    - family-names: "Wang"
+      given-names: "Jinliang"
+    - family-names: "Wang"
+      given-names: "Meiqin"
+  collection-title: "Proceedings of the 35th USENIX Security Symposium (USENIX Security 26)"
+  year: 2026
+  month: 8
+  start: 517
+  end: 531
+  isbn: "978-1-939133-58-8"
+  publisher:
+    name: "USENIX Association"
+  url: "https://www.usenix.org/conference/usenixsecurity26/presentation/liu-guowei"

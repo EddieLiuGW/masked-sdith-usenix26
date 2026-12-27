@@ -1,0 +1,10 @@
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.pyc
+__pycache__/
+.DS_Store
+Thumbs.db
